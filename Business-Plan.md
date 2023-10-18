@@ -1,2 +1,2 @@
-Company Name: Cyberry Guard
-Slogan: Your data is our priority.
+#Cyberry Guard
+#Your data is our priority.
