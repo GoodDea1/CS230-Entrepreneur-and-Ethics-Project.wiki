@@ -16,9 +16,9 @@ Ndeye Traore is a student pursuing a Bachelor degree at California State Univers
 
 ***
 
-Jiajun Wen 
+Jiajun Wen is a student in computer science at California state university east bay. He works for Cyberry Guard. He wants to provide cutting-edge internet security solutions that ensure the safety and privacy of our clients, maintaining a zero-tolerance policy for cyber threats and breaches.
 ### Our Strategy
 We have observed another cyber security company that goes by the name [Bishop Fox](https://bishopfox.com/) and we have learned a lot about what it takes to be a cyber security firm. What we have learned will be displayed in the form of three OKRs.
-1. 
+
 ### Slogan
 Safety in every byte.
