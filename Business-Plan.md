@@ -5,10 +5,11 @@ Our goal as a cyber security firm is to assist other companies in finding and el
 ### External Opportunities
 We would like to be partnered with a laptop manufacturing company called [Framework](https://frame.work/) who have a very admirable mission to provide consumers with laptops that have internal components that can be easily removed and replaced which makes these one of the most reparable laptops on the market. Inspired by this concept, our company has elected to offer our antivirus program as an option for consumers to be preinstalled into the Framework laptop. We would like to host conferences for companies like [Microsoft](https://www.microsoft.com/en-us/) and [Amazon](https://www.amazon.com/) where we present our service for other companies and explain how we would help them substantially with cyber security issues. We would be able to discuss recent data breaches they had and see if they can agree to let us locate and erase vulnerabilities.
 ### The Team
-Nicholas Deal is a CSU East Bay student who is working towards a Bachelor's degree and is the founder and director of Cyberry Guard who is a dedicated believer in the protection of company and user information. His main role is contacting various clients and discuss possible deals whether it's security audits or co-development.
 ![IMG_20231015_153744](https://github.com/GoodDea1/CS230-Entrepreneur-and-Ethics-Project/assets/130798858/7fd691e4-5770-475c-ba52-a21620c2acf5)
+Nicholas Deal is a CSU East Bay student who is working towards a Bachelor's degree and is the founder and director of Cyberry Guard who is a dedicated believer in the protection of company and user information. His main role is contacting various clients and discuss possible deals whether it's security audits or co-development.
 
 ***
+
 ![92AEAC2D-50E5-4A46-8C0A-2A11105FD5B4_1_201_a](https://github.com/GoodDea1/CS230-Entrepreneur-and-Ethics-Project/assets/144501662/22e547a7-5345-46d0-b791-03ca3f626117)
 
 Ndeye Traore is a student pursuing a Bachelor degree at California State University East Bay. Ndeye also serves as a senior manager of DevSecOps at Cyberry Guard. Her role is to create a more secure and efficient software development process by identifying and addressing security issues early, reducing vulnerabilities, and fostering a culture of shared responsibility for security within an organization.
