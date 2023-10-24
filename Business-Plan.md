@@ -20,6 +20,8 @@ Jiajun Wen is a student in computer science at California state university east 
 ### Our Strategy
 We have observed another cyber security company that goes by the name [Bishop Fox](https://bishopfox.com/) and we have learned a lot about what it takes to be an adequate cyber security firm. We would need to adopt various cyber security techniques so that we have a large enough repertoire to handle cyber security threats. Over the next three to five years, we will build up our research division to figure out the best ways to deter emerging malware. We will train professionals certain processes and skills such as penetration testing, red teaming, and security assessments. We have formulated three OKRs or key milestones to list what we are working towards.
 1. Achieve record yearly revenue growth.
+    1. Generate $100,000 in new revenue.
+    2. Onboard 100 new clients.
 2. Expand our research division.
 3. Make our company more well known.
 ### Slogan
