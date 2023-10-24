@@ -22,7 +22,13 @@ We have observed another cyber security company that goes by the name [Bishop Fo
 1. Achieve record yearly revenue growth.
     1. Generate $100,000 in new revenue.
     2. Onboard 100 new clients.
+    3. Sell 10,000 anti-virus programs.
 2. Expand our research division.
+    1. Hire and train 50 cyber security professionals.
+    2. Discover 3 new malware programs.
 3. Make our company more well known.
+    1. Hire a marketing company to create 5 advertisements.
+    2. Gain 100,000 views on our YouTube channel.
+    3. Invite 200 companies to our conferences.
 ### Slogan
 Safety in every byte.
