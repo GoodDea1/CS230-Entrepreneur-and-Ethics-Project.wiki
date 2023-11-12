@@ -1,3 +1,3 @@
-First OKR: Achieve record yearly revenue growth.
+OKR #1: Achieve record yearly revenue growth.
 
-Experimentation:
+Experimentation: For this OKR, 
