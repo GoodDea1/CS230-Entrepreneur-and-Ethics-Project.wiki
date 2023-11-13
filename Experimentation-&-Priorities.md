@@ -24,8 +24,8 @@ Weeks 5-8: Implement social media campaigns and community engagement activities.
 
 Weeks 9-12: Continue content creation and distribution. Monitor and adjust policies based on early performance metrics.
 
-evaluation:
+Evaluation:
 
-At the end of the quarter, progress is assessed against the set okr. Based on the results and feedback received, adjust the strategy for the next quarter. Constantly refine and expand your efforts to maintain and grow your company's presence in the cybersecurity field.
+At the end of the quarter, progress is assessed against the set OKR. Based on the results and feedback received, adjust the strategy for the next quarter. Constantly refine and expand your efforts to maintain and grow your company's presence in the cybersecurity field.
 
 
