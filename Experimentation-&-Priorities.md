@@ -7,7 +7,7 @@ Experimentation: For this first OKR, testing will be relatively simple but will 
 
 OKR #2: Expand our research division. 
 
-Experimentation: 
+Experimentation: To assess the effectiveness of our objectives in expanding the research division, hiring and training 50 cybersecurity professionals, and uncovering 3 new malware programs, a sequence of experiments will be carried out. Initially, we will utilize digital modeling tools such as AutoCAD or SketchUp to construct a prototype of an improved research facility, visually outlining our expansion strategy. Valuable input from potential customers, including internal stakeholders and clients, will be collected to refine the facility's design. Subsequently, a prototype for the hiring and training plan will be crafted using document creation tools and project management software, detailing the recruitment process and training modules. Engagement with potential cybersecurity professionals through focus groups and surveys will be undertaken to ensure alignment with their expectations. Finally, a template for documenting new malware programs will be established, serving as a prototype for the research process. The discovery and analysis of 3 new malware programs will be facilitated using cybersecurity analysis tools, and the findings will be disseminated through collaboration platforms. Seeking input from other cybersecurity researchers and organizations will enhance the real-world impact of the research. These experiments, incorporating prototypes and involving stakeholders, are designed to implement measurable metrics and evaluate the successful attainment of our strategic objectives.
 
 ***
 
