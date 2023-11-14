@@ -1,3 +1,4 @@
+###Experimentations
 OKR #1: Achieve record yearly revenue growth.
 
 Experimentation: For this first OKR, testing will be relatively simple but will have separate parts. What we need to do is setup a simple webpage that gives the option for users to purchase and download our anti-virus software tools. Then, after a period of one month, we will measure the amount of anti-software tools that have been sold and therefore the amount of revenue that has been generated. The second part of the experiment is to host a conference for potential clients to attend. During this conference, we will show a presentation on what we can do for our clients. After the conference, we will measure the amount of companies that have agreed to do business with us. Then we must wait two weeks to allow the companies that have attended the conference to finalize their decision. During this period of time, we will measure the amount of calls we have received that are about accepting our services. This amount of calls and the initial amount of companies that accepted our services will count towards the amount of onboard clients.
@@ -28,4 +29,5 @@ Evaluation:
 
 At the end of the quarter, progress is assessed against the set OKR. Based on the results and feedback received, adjust the strategy for the next quarter. Constantly refine and expand your efforts to maintain and grow your company's presence in the cybersecurity field.
 
-
+### Priorities
+The experiment that will be given the highest priority will be testing OKR #2 since we need to be able to have the manpower and knowledge available in order to offer solutions to our clients. We need to know if OKR #2 succeeds so that OKRs #1 and #3 can also succeed.
