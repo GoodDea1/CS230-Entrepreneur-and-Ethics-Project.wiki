@@ -5,7 +5,7 @@ At Cyberry Guard, we are committed to upholding the highest ethical standards in
 * Confidentiality: We protect the confidentiality and privacy of customer information and proprietary data. 
 * Professional: We treat ourselves with professionalism and respect and are committed to excellence in all our interactions.
 * Integrity: We act with honesty, transparency and uphold the truth in all our actions and decisions.
-* Responsibility: We are responsible for our actions and their consequences.
+* Responsibility: We are responsible for our actions and our consequences.
 * Compliance: We comply with all relevant laws, Regulations and industry standards. 
 
 ## Privacy and Security
@@ -16,12 +16,12 @@ This policy will be reviewed annually and updated as needed to address evolving 
 ### Board
 **Tim Cook**:
 
-Tim Cook is the CEO of Apple. Under his leadership, Apple has been committed to protecting privacy and security. He oversaw the development of encryption and security features for Apple products. Cook is an advocate for user privacy and defends these principles at law and in public forums. The reason I choose Tim Cook is that he has experience leading a technology company with a strong focus on user privacy and security, which makes him an ideal candidate for our board. His insights on protecting user data are consistent with the mission and values of our cybersecurity company. 
+Tim Cook is the CEO of Apple. Under his leadership, Apple has been committed to protecting privacy and security. He oversaw the development of encryption and security features for Apple products. Cook is an advocate for user privacy and defends these principles at law and in public forums. The reason we choose Tim Cook is that he has experience leading a technology company with a strong focus on user privacy and security, which makes him an ideal candidate for our board. His insights on protecting user data are consistent with the mission and values of our cybersecurity company. 
 
 **Dr. Lory Faith Craner**:
 
-Dr. Lory Faith Craner is a professor of computer science and Engineering and public policy at Carnegie Mello University. She is a leading expert on available privacy and security. And her research focuses on user-centered security and privacy. I picked her because her expertise in cybersecurity, privacy, and usability makes her a great addition to the board. She can provide insights into designing user-friendly security measures and ensuring policies are aligned with real-world usability considerations. 
+Dr. Lory Faith Craner is a professor of computer science and Engineering and public policy at Carnegie Mello University. She is a leading expert on available privacy and security. And her research focuses on user-centered security and privacy. We picked her because her expertise in cybersecurity, privacy, and usability makes her a great addition to the board. She can provide insights into designing user-friendly security measures and ensuring policies are aligned with real-world usability considerations. 
 
 **Vint Cerf**:
 
-Vint Cerf is often called on of the "fathers of the Internet." He is the co-inventor of the Internet TCP/IP protocol and an important figure in the development of the networked world. Cerf has been involved in technology policy and ethical discussions. Vint Cerf's deep understanding of the technical and policy aspects of the Internet and technology, coupled with his historical perspective on the development of the digital world, can provide valuable insight into the ethical and safety issues relevant to our company. 
+Vint Cerf is often called one of the "fathers of the Internet." He is the co-inventor of the Internet TCP/IP protocol and an important figure in the development of the networked world. Cerf has been involved in technology policy and ethical discussions. Vint Cerf's deep understanding of the technical and policy aspects of the Internet and technology, coupled with his historical perspective on the development of the digital world, can provide valuable insight into the ethical and safety issues relevant to our company. 
