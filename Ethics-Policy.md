@@ -16,7 +16,7 @@ This policy will be reviewed annually and updated as needed to address evolving 
 ### Board
 **Tim Cook**:
 
-Tim Cook is the CEO of Apple. Under his leadership, Apple has been committed to protecting privacy and security. He oversaw the development of encryption and security features for Apple products. Cook is an advocate for user privacy and defends these principles at law and in public forums. The reason we choose Tim Cook is that he has experience leading a technology company with a strong focus on user privacy and security, which makes him an ideal candidate for our board. His insights on protecting user data are consistent with the mission and values of our cybersecurity company. 
+Tim Cook is the CEO of Apple. Under his leadership, Apple has been committed to protecting privacy and security. He oversaw the development of encryption and security features for Apple products. Cook is an advocate for user privacy and defends these principles at law and in public forums. The reason we choose Tim Cook is that he has experience leading a technology company with a strong focus on user privacy and security, which makes him an ideal person for our board. His insights on protecting user data are consistent with the mission and values of our cybersecurity company. 
 
 **Dr. Lory Faith Craner**:
 
